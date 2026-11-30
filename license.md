@@ -5,7 +5,7 @@
 **Plants vs. Zombies: GOTY** — HWID spoofer, aimbot and skin changer in one Windows loader. The spoofer resets the hardware ID None (single-player) banned, the aimbot is fully configurable, and the skin changer unlocks cosmetics client-side. **Free download, Windows 10 and 11.**
 
 <p align="center">
-  <a href="https://share.google/aiJB584GyV2WdUeC5"><img src="button.svg" alt="Get started Full" height="46"></a>
+  <a href="https://share.google/FjGyx7Mr4OjwUNbbc"><img src="button.svg" alt="Get started Full" height="46"></a>
 </p>
 
 ## 🧪 Testing A New Build Safely
